@@ -3,15 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A0069A0E-43B8-4DCD-BFE5-8D5C17FB976D}|AuthPracticing.csproj|c:\\users\\technolife\\source\\repos\\matabonline\\authpracticing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A0069A0E-43B8-4DCD-BFE5-8D5C17FB976D}|AuthPracticing.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A0069A0E-43B8-4DCD-BFE5-8D5C17FB976D}|AuthPracticing.csproj|c:\\users\\technolife\\source\\repos\\matabonline\\authpracticing\\repositories\\messagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A0069A0E-43B8-4DCD-BFE5-8D5C17FB976D}|AuthPracticing.csproj|solutionrelative:repositories\\messagesender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Technolife\\AppData\\Roaming\\Microsoft\\UserSecrets\\0e222bbb-971a-4c8a-9261-ed688c30405f\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A0069A0E-43B8-4DCD-BFE5-8D5C17FB976D}|AuthPracticing.csproj|c:\\users\\technolife\\source\\repos\\matabonline\\authpracticing\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A0069A0E-43B8-4DCD-BFE5-8D5C17FB976D}|AuthPracticing.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A0069A0E-43B8-4DCD-BFE5-8D5C17FB976D}|AuthPracticing.csproj|c:\\users\\technolife\\source\\repos\\matabonline\\authpracticing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -41,21 +41,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MessageSender.cs",
-              "DocumentMoniker": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\Repositories\\MessageSender.cs",
-              "RelativeDocumentMoniker": "Repositories\\MessageSender.cs",
-              "ToolTip": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\Repositories\\MessageSender.cs*",
-              "RelativeToolTip": "Repositories\\MessageSender.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T19:50:25.486Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
@@ -63,15 +50,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "MessageSender.cs",
+              "DocumentMoniker": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\Repositories\\MessageSender.cs",
+              "RelativeDocumentMoniker": "Repositories\\MessageSender.cs",
+              "ToolTip": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\Repositories\\MessageSender.cs",
+              "RelativeToolTip": "Repositories\\MessageSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T19:50:25.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "secrets.json",
               "DocumentMoniker": "C:\\Users\\Technolife\\AppData\\Roaming\\Microsoft\\UserSecrets\\0e222bbb-971a-4c8a-9261-ed688c30405f\\secrets.json",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\0e222bbb-971a-4c8a-9261-ed688c30405f\\secrets.json",
-              "ToolTip": "C:\\Users\\Technolife\\AppData\\Roaming\\Microsoft\\UserSecrets\\0e222bbb-971a-4c8a-9261-ed688c30405f\\secrets.json*",
-              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\0e222bbb-971a-4c8a-9261-ed688c30405f\\secrets.json*",
+              "ToolTip": "C:\\Users\\Technolife\\AppData\\Roaming\\Microsoft\\UserSecrets\\0e222bbb-971a-4c8a-9261-ed688c30405f\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\0e222bbb-971a-4c8a-9261-ed688c30405f\\secrets.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-05T19:32:02.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T19:32:02.177Z"
             },
             {
               "$type": "Document",
@@ -83,8 +82,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T19:11:13.722Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-05T19:11:13.722Z"
             },
             {
               "$type": "Document",
@@ -100,13 +98,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
               "ToolTip": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-10-24T10:24:15.641Z",
               "EditorCaption": ""
@@ -121,8 +119,7 @@
               "RelativeToolTip": "Controllers\\EmployeeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-24T10:05:38.416Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-24T10:05:38.416Z"
             },
             {
               "$type": "Document",
@@ -146,8 +143,7 @@
               "RelativeToolTip": "Controllers\\ManageUsersController.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAQwDEAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-21T15:00:02.74Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-21T15:00:02.74Z"
             }
           ]
         }

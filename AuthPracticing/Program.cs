@@ -38,6 +38,13 @@ builder.Services.AddAuthentication()
 builder.Services.AddAuthorization(option =>
 {
     option.AddPolicy("EmployeeList", policy => policy.RequireClaim(ClaimTypeStore.EmployeeList));
+
+    option.AddPolicy("ClaimOrRole", policy =>
+    {
+        policy.RequireAssertion(context =>
+        context.User.HasClaim(ClaimTypeStore.EmployeeDetail, true.ToString()) || context.User.IsInRole("Admin"));
+    }
+    );
 });
 var app = builder.Build();
 
@@ -65,3 +72,4 @@ app.MapControllerRoute(
 
 
 app.Run();
+
