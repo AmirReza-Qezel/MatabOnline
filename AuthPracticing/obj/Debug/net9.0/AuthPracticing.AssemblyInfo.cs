@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AuthPracticing")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+122830722afa2d7768aa460697d5b8a04c163db5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+637f257e9a63d754d91f854c09c808a01fb43691")]
 [assembly: System.Reflection.AssemblyProductAttribute("AuthPracticing")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AuthPracticing")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

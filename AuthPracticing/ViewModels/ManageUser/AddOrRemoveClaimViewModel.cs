@@ -1,8 +1,15 @@
-﻿namespace AuthPracticing.ViewModels.ManageUser
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace AuthPracticing.ViewModels.ManageUser
 {
     public class AddOrRemoveClaimViewModel
     {
-        public AddOrRemoveClaimViewModel() 
+        #region Constructor
+
+        public AddOrRemoveClaimViewModel()
         {
             UserClaims = new List<ClaimsViewModel>();
         }
@@ -13,12 +20,30 @@
             UserClaims = userClaims;
         }
 
-        public string? UserId { get; set; }
-        public IList<ClaimsViewModel>? UserClaims { get; set; }
+        #endregion
+
+
+        public string UserId { get; set; }
+        public IList<ClaimsViewModel> UserClaims { get; set; }
     }
+
     public class ClaimsViewModel
     {
-        public string? ClaimType { get; set; }
+
+        #region Constructor
+
+        public ClaimsViewModel()
+        {
+        }
+
+        public ClaimsViewModel(string claimType)
+        {
+            ClaimType = claimType;
+        }
+
+        #endregion
+
+        public string ClaimType { get; set; }
         public bool IsSelected { get; set; }
     }
 }

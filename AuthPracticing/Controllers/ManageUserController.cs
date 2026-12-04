@@ -1,6 +1,6 @@
 ﻿using AuthPracticing.Repositories;
 using AuthPracticing.ViewModels.ManageUser;
-using IdentitySample.ViewModels.ManageUser;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -8,16 +8,17 @@ using System.Security.Claims;
 
 namespace AuthPracticing.Controllers
 {
-    public class ManageUsersController : Controller
+    public class ManageUserController : Controller
     {
         private readonly RoleManager<IdentityRole> _roleManager;
         private readonly UserManager<IdentityUser> _userManager;
 
-        public ManageUsersController(RoleManager<IdentityRole> roleManager,UserManager<IdentityUser> userManager) 
+        public ManageUserController(RoleManager<IdentityRole> roleManager,UserManager<IdentityUser> userManager) 
         {
             _roleManager = roleManager;
             _userManager = userManager;
         }
+        [Authorize]
         public IActionResult Index()
         {
             var model = _userManager.Users.
@@ -29,7 +30,7 @@ namespace AuthPracticing.Controllers
         public async Task<IActionResult> EditUser(string id)
         {
             if (string.IsNullOrEmpty(id)) return NotFound();
-            var user = await _userManager.FindByNameAsync(id);
+            var user = await _userManager.FindByIdAsync(id);
             if (user == null) return NotFound();
             return View(user);
         }

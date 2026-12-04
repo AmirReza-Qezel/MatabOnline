@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Options;
+using System.Drawing.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -42,7 +43,8 @@ builder.Services.AddAuthorization(option =>
     option.AddPolicy("ClaimOrRole", policy =>
     {
         policy.RequireAssertion(context =>
-        context.User.HasClaim(ClaimTypeStore.EmployeeDetail, true.ToString()) || context.User.IsInRole("Admin"));
+        context.User.HasClaim(ClaimTypeStore.EmployeeDetail, true.ToString()) || context.User.IsInRole("Admin")
+        );
     }
     );
 });
@@ -72,4 +74,5 @@ app.MapControllerRoute(
 
 
 app.Run();
+
 

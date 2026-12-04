@@ -1,4 +1,4 @@
-﻿namespace IdentitySample.ViewModels.ManageUser
+﻿namespace AuthPracticing.ViewModels.ManageUser
 {
     public class IndexViewModel
     {
