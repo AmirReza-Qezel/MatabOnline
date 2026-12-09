@@ -53,6 +53,7 @@ builder.Services.AddAuthorization(option =>
     }
     );
 });
+builder.Services.AddMemoryCache(); 
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

@@ -17,5 +17,6 @@ namespace AuthPracticing.Models.Context
             // Code here ...
         }
         public DbSet<Employee> Employees { get; set; }
+        public DbSet<SiteSetting> SiteSettings { get; set; }
     }
 }
