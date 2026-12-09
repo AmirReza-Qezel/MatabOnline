@@ -1,5 +1,6 @@
 using AuthPracticing.Models.Context;
 using AuthPracticing.Repositories;
+using AuthPracticing.Security.Default;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -45,6 +46,10 @@ builder.Services.AddAuthorization(option =>
         policy.RequireAssertion(context =>
         context.User.HasClaim(ClaimTypeStore.EmployeeDetail, true.ToString()) || context.User.IsInRole("Admin")
         );
+    });
+    option.AddPolicy("ClaimHandler", policy =>
+    {
+        policy.Requirements.Add(new ClaimRequirement(ClaimTypeStore.EmployeeDetail, true.ToString()));
     }
     );
 });

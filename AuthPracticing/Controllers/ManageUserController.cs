@@ -18,7 +18,7 @@ namespace AuthPracticing.Controllers
             _roleManager = roleManager;
             _userManager = userManager;
         }
-        [Authorize]
+        [Authorize("ClaimHandler")]
         public IActionResult Index()
         {
             var model = _userManager.Users.
