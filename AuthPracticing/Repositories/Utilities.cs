@@ -20,7 +20,7 @@ namespace AuthPracticing.Repositories
             _dbContext = dbContext;
         }
 
-        public IList<ActionAndControllerName> ActionAndControllerNamesList()
+        public IList<ActionAndControllerName> AreasAndActionAndControllerNamesList()
         {
             Assembly asm = Assembly.GetExecutingAssembly();
             var contradistinction = asm.GetTypes()

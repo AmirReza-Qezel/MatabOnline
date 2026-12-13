@@ -8,7 +8,7 @@ namespace AuthPracticing.Repositories
 {
     public interface IUtilities
     {
-        public IList<ActionAndControllerName> ActionAndControllerNamesList();
+        public IList<ActionAndControllerName> AreasAndActionAndControllerNamesList();
         public IList<string> GetAllAreasNames();
         public string DataBaseRoleValidationGuid();
     }

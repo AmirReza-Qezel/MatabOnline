@@ -30,7 +30,9 @@ builder.Services.AddIdentity<IdentityUser, IdentityRole>(options =>
         options.Password.RequiredLength = 6;
     }).AddEntityFrameworkStores<AuthPracticingDbContext>()
     .AddDefaultTokenProviders();
+builder.Services.AddMemoryCache();
 builder.Services.AddScoped<IMessageSender, MessageSender>();
+builder.Services.AddTransient<IUtilities,Utilities>();
 builder.Services.AddAuthentication()
     .AddGoogle(options =>
     {
@@ -53,7 +55,6 @@ builder.Services.AddAuthorization(option =>
     }
     );
 });
-builder.Services.AddMemoryCache(); 
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
