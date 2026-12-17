@@ -9,6 +9,7 @@
       "AuthPracticing/1.0.0": {
         "dependencies": {
           "Microsoft.AspNetCore.Authentication.Google": "9.0.21",
+          "Microsoft.AspNetCore.Authorization": "9.0.20",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "9.0.20",
           "Microsoft.EntityFrameworkCore": "9.0.20",
           "Microsoft.EntityFrameworkCore.Design": "9.0.20",
@@ -70,6 +71,19 @@
           }
         }
       },
+      "Microsoft.AspNetCore.Authorization/9.0.20": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Metadata": "9.0.20",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.20",
+          "Microsoft.Extensions.Options": "9.0.20"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.AspNetCore.Authorization.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.2026.41407"
+          }
+        }
+      },
       "Microsoft.AspNetCore.Cryptography.Internal/9.0.20": {
         "runtime": {
           "lib/net9.0/Microsoft.AspNetCore.Cryptography.Internal.dll": {
@@ -97,6 +111,14 @@
         "runtime": {
           "lib/net9.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll": {
             "assemblyVersion": "9.0.20.0",
+            "fileVersion": "9.0.2026.41407"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Metadata/9.0.20": {
+        "runtime": {
+          "lib/net9.0/Microsoft.AspNetCore.Metadata.dll": {
+            "assemblyVersion": "9.0.0.0",
             "fileVersion": "9.0.2026.41407"
           }
         }
@@ -1095,6 +1117,13 @@
       "path": "microsoft.aspnetcore.authentication.google/9.0.21",
       "hashPath": "microsoft.aspnetcore.authentication.google.9.0.21.nupkg.sha512"
     },
+    "Microsoft.AspNetCore.Authorization/9.0.20": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zwdjqHimej1oPKOHpZNaF418srWa7LW/aC6mKe1Vcgyd2K8xMllweQEKpbMYcMyIXNXpP8vOaNPzQu/UUEoyfw==",
+      "path": "microsoft.aspnetcore.authorization/9.0.20",
+      "hashPath": "microsoft.aspnetcore.authorization.9.0.20.nupkg.sha512"
+    },
     "Microsoft.AspNetCore.Cryptography.Internal/9.0.20": {
       "type": "package",
       "serviceable": true,
@@ -1115,6 +1144,13 @@
       "sha512": "sha512-UIbrM2Adib8UmKvZPAinowwTEWYp+GnN6q/LLq7H9T/D5Jj8vryhWTQi+b4Sz/4s1tqsgpq9VaWKrNvDc3Oq/w==",
       "path": "microsoft.aspnetcore.identity.entityframeworkcore/9.0.20",
       "hashPath": "microsoft.aspnetcore.identity.entityframeworkcore.9.0.20.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Metadata/9.0.20": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vEB+9KcX8XBSWI6gjgObbB5M0R9WVVTfgYTvHn053iRSm9/WkkeEv+Oa+xlGVmUKK1T7fip7qVnCpAqqxGQHzg==",
+      "path": "microsoft.aspnetcore.metadata/9.0.20",
+      "hashPath": "microsoft.aspnetcore.metadata.9.0.20.nupkg.sha512"
     },
     "Microsoft.Bcl.AsyncInterfaces/7.0.0": {
       "type": "package",

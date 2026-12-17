@@ -1,5 +1,6 @@
 ﻿using AuthPracticing.Repositories;
 using AuthPracticing.ViewModels.Role;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Caching.Memory;
@@ -7,6 +8,7 @@ using System.Security.Claims;
 
 namespace AuthPracticing.Controllers
 {
+    [Authorize(Policy = "DynamicRole")]
     public class RoleController : Controller
     {
         private readonly RoleManager<IdentityRole> _roleManager;
@@ -19,7 +21,7 @@ namespace AuthPracticing.Controllers
             _utilities = utilities;
             _memoryCache = memoryCache;
         }
-
+        
         public IActionResult Index()
         {
             var roles = _roleManager.Roles.ToList();
@@ -65,7 +67,7 @@ namespace AuthPracticing.Controllers
                     {
                         var areaName = string.IsNullOrEmpty(requestRole.AreaName) ? "NoArea" : requestRole.AreaName;
                         await _roleManager.AddClaimAsync(role,
-                            new Claim($"{areaName}|{requestRole.ActionName}|{requestRole.ControllerName}", true.ToString()));
+                           new Claim($"{areaName}|{requestRole.ControllerName}|{requestRole.ActionName}".ToUpper(), true.ToString()));
                     }
                     return RedirectToAction("Index");
                 }

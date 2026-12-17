@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "rFKCIshBNfE=",
+  "dgSpecHash": "WQB24SMa/fo=",
   "success": true,
   "projectFilePath": "C:\\Users\\Technolife\\source\\repos\\MatabOnline\\AuthPracticing\\AuthPracticing.csproj",
   "expectedPackageFiles": [
@@ -8,9 +8,11 @@
     "C:\\Users\\Technolife\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.aspnetcore.authentication.google\\9.0.21\\microsoft.aspnetcore.authentication.google.9.0.21.nupkg.sha512",
+    "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.aspnetcore.authorization\\9.0.20\\microsoft.aspnetcore.authorization.9.0.20.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\9.0.20\\microsoft.aspnetcore.cryptography.internal.9.0.20.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.aspnetcore.cryptography.keyderivation\\9.0.20\\microsoft.aspnetcore.cryptography.keyderivation.9.0.20.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\9.0.20\\microsoft.aspnetcore.identity.entityframeworkcore.9.0.20.nupkg.sha512",
+    "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.aspnetcore.metadata\\9.0.20\\microsoft.aspnetcore.metadata.9.0.20.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\7.0.0\\microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.build.framework\\17.8.43\\microsoft.build.framework.17.8.43.nupkg.sha512",
     "C:\\Users\\Technolife\\.nuget\\packages\\microsoft.build.locator\\1.7.8\\microsoft.build.locator.1.7.8.nupkg.sha512",

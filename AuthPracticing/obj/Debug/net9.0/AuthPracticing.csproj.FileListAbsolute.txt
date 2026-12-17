@@ -232,3 +232,5 @@ C:\Users\Technolife\source\repos\MatabOnline\AuthPracticing\obj\Debug\net9.0\Aut
 C:\Users\Technolife\source\repos\MatabOnline\AuthPracticing\obj\Debug\net9.0\AuthPracticing.genruntimeconfig.cache
 C:\Users\Technolife\source\repos\MatabOnline\AuthPracticing\obj\Debug\net9.0\ref\AuthPracticing.dll
 C:\Users\Technolife\source\repos\MatabOnline\AuthPracticing\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.Google.dll
+C:\Users\Technolife\source\repos\MatabOnline\AuthPracticing\bin\Debug\net9.0\Microsoft.AspNetCore.Authorization.dll
+C:\Users\Technolife\source\repos\MatabOnline\AuthPracticing\bin\Debug\net9.0\Microsoft.AspNetCore.Metadata.dll

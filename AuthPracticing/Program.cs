@@ -1,6 +1,8 @@
 using AuthPracticing.Models.Context;
 using AuthPracticing.Repositories;
 using AuthPracticing.Security.Default;
+using AuthPracticing.Security.DynamicRole;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -32,7 +34,9 @@ builder.Services.AddIdentity<IdentityUser, IdentityRole>(options =>
     .AddDefaultTokenProviders();
 builder.Services.AddMemoryCache();
 builder.Services.AddScoped<IMessageSender, MessageSender>();
-builder.Services.AddTransient<IUtilities,Utilities>();
+builder.Services.AddScoped<IAuthorizationHandler, DynamicRoleHandler>();
+builder.Services.AddDataProtection();
+builder.Services.AddTransient<IUtilities, Utilities>();
 builder.Services.AddAuthentication()
     .AddGoogle(options =>
     {
@@ -52,34 +56,35 @@ builder.Services.AddAuthorization(option =>
     option.AddPolicy("ClaimHandler", policy =>
     {
         policy.Requirements.Add(new ClaimRequirement(ClaimTypeStore.EmployeeDetail, true.ToString()));
+    });
+    option.AddPolicy("DynamicRole",
+      policy =>
+      {
+        policy.Requirements.Add(new DynamicRoleRequirement());
+      });
+    });
+    var app = builder.Build();
+
+    // Configure the HTTP request pipeline.
+    if (!app.Environment.IsDevelopment())
+    {
+        app.UseExceptionHandler("/Home/Error");
+        // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
+        app.UseHsts();
     }
-    );
-});
-var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (!app.Environment.IsDevelopment())
-{
-    app.UseExceptionHandler("/Home/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-    app.UseHsts();
-}
+    app.UseHttpsRedirection();
+    app.UseRouting();
+    app.MapStaticAssets();
+    app.UseAuthentication();
+    app.UseAuthorization();
 
-app.UseHttpsRedirection();
-app.UseRouting();
-
-app.UseAuthorization();
-
-app.MapStaticAssets();
-app.UseAuthentication();
-app.UseAuthorization();
-
-app.MapControllerRoute(
-    name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}")
-    .WithStaticAssets();
+    app.MapControllerRoute(
+        name: "default",
+        pattern: "{controller=Home}/{action=Index}/{id?}")
+        .WithStaticAssets();
 
 
-app.Run();
+    app.Run();
 
 
